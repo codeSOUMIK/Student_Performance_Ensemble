@@ -1,0 +1,17 @@
+
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+# Local database
+database/*.db
+
+# Generated model files (include these only if you intentionally
+# want to distribute your trained models)
+models/**/*.pkl
+models/**/*.joblib
+
+# Temporary files
+.DS_Store

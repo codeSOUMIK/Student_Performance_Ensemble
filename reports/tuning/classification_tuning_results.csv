@@ -1,0 +1,4 @@
+Model,Best CV Macro F1,Test Accuracy,Balanced Accuracy,Precision,Recall,Test F1,Best Parameters
+gradient_boosting,0.8127434769649191,0.7848101265822784,0.7910943223443223,0.7906873219373219,0.7910943223443223,0.7895772859216256,"{'model__n_estimators': 150, 'model__min_samples_split': 4, 'model__min_samples_leaf': 4, 'model__max_depth': 2, 'model__learning_rate': 0.01}"
+xgboost,0.8124484629152343,0.7848101265822784,0.7910943223443223,0.7906873219373219,0.7910943223443223,0.7895772859216256,"{'model__subsample': 0.9, 'model__reg_lambda': 2, 'model__n_estimators': 150, 'model__max_depth': 3, 'model__learning_rate': 0.01, 'model__colsample_bytree': 1.0}"
+logistic_regression,0.6642311039360156,0.759493670886076,0.7740384615384616,0.7785326086956521,0.7740384615384616,0.7751566193853427,"{'model__solver': 'lbfgs', 'model__class_weight': None, 'model__C': 1}"
